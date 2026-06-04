@@ -69,14 +69,6 @@ const getAllVideos = asyncHandler(async (req, res) => {
 });
 
 const publishAVideo = asyncHandler(async (req, res) => {
-    // check the title and description
-    // check video file 
-    // upload on loacl server and check
-    // upload on cloudinary and check 
-    // delete after uploading
-    // save the url,description,title and etc on db
-    // check if saved 
-    // return the res
 
     const { title, description } = req.body;
 
